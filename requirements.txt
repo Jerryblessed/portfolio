@@ -1,0 +1,13 @@
+flask
+flask-sqlalchemy
+flask-login
+flask-wtf
+flask-mail
+flask-admin
+werkzeug
+pymysql
+cryptography
+requests
+wtforms
+email-validator
+flask_migrate
